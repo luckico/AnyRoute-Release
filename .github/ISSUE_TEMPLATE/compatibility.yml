@@ -1,0 +1,42 @@
+name: Protocol / Subscription Compatibility
+description: Report a subscription format, panel header, or protocol parsing issue.
+labels: ["compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove tokens, UUIDs, passwords, and private domains before sharing sample configs.
+  - type: dropdown
+    id: source
+    attributes:
+      label: Panel / Format
+      options:
+        - 3x-ui
+        - Remnawave
+        - Marzban
+        - PasarGuard
+        - Clash / Mihomo YAML
+        - sing-box JSON
+        - Surge / Loon / Quantumult X
+        - WireGuard / AmneziaWG .conf
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AnyRoute Version & Platform
+      placeholder: e.g. 2026.12.1, Android
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What failed to parse or behave as expected?
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Minimal redacted sample config or response headers
+      render: text
