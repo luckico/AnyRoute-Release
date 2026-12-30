@@ -64,6 +64,8 @@ Case-insensitive HTTP headers:
 | `profile-update-interval` | `12` | Sets auto-update interval (hours) |
 | `profile-web-page-url` | `https://example.com` | Links to your user dashboard |
 | `support-url` | `https://t.me/your_support` | Links to your support channel or bot |
+| `announce` | `base64:TWFpbnRlbmFuY2UgdG9uaWdodA==` or plain/URL-encoded text | Shows an announcement banner inside the subscription card |
+| `announce-url` | `https://example.com/status` | Optional `http://` / `https://` link opened when tapping the announcement banner |
 
 ## 4. Client User-Agent & Auto-Detection
 
