@@ -1,0 +1,22 @@
+name: Feature Request
+description: Suggest an enhancement or panel integration capability.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do that AnyRoute does not support yet?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: input
+    id: platforms
+    attributes:
+      label: Relevant platform(s)
+      placeholder: e.g. All / iOS / macOS / Android

@@ -1,0 +1,53 @@
+name: Bug Report
+description: Report a crash, connection issue, or incorrect behavior in AnyRoute.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do **not** paste real server credentials, private keys, or live subscription URLs containing tokens. Redact them before submitting.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - iOS
+        - iPadOS
+        - macOS
+        - Android (Google Play)
+        - Android (Direct APK)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AnyRoute Version & Build
+      placeholder: e.g. 2026.12.1 (1)
+    validations:
+      required: true
+  - type: input
+    id: os_version
+    attributes:
+      label: OS Version
+      placeholder: e.g. iOS 18.2 / macOS 15.3 / Android 15
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs (redacted)
+      render: text

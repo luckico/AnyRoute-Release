@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability Report
+    url: mailto:support@anyroute.dev
+    about: Please report security issues privately by email instead of opening a public issue.
+  - name: Documentation & Integration Guide
+    url: https://github.com/luckico/AnyRoute-Release/blob/main/INTEGRATION.md
+    about: Deep links, supported subscription headers, and client User-Agent behavior.
